@@ -5,7 +5,6 @@ class Solution {
             if(i*i<=n) count++;
         }
         return count;
-        
     }
 
     public int bulbSwitch(int n) {
